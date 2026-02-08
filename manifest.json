@@ -1,0 +1,10 @@
+{
+  "app": "SUKET TEKI GPS",
+  "startTime": "2026-02-08T10:01:20.000Z",
+  "endTime": "2026-02-08T10:15:10.000Z",
+  "totalDistance_km": "2.35",
+  "duration_sec": 830,
+  "path": [
+    {"lat":-7.92,"lng":113.75,"time":1707380000000}
+  ]
+}
